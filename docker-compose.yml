@@ -1,0 +1,13 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      ConnectionStrings__Warehouse: "Data Source=/data/warehouse.db"
+    volumes:
+      - warehouse-data:/data
+
+volumes:
+  warehouse-data:

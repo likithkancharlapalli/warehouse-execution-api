@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/WarehouseExecution.Api/WarehouseExecution.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/WarehouseExecution.IntegrationTests/WarehouseExecution.IntegrationTests.csproj" />
+    <Project Path="tests/WarehouseExecution.UnitTests/WarehouseExecution.UnitTests.csproj" />
+  </Folder>
+</Solution>
